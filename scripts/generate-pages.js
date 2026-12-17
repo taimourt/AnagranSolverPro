@@ -43,6 +43,8 @@ function renderHtml(t, lang) {
 
       gtag('config', 'G-BK36P6YSCX');
     </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5765630498148034"
+     crossorigin="anonymous"></script>
     <title>${t.meta.title}</title>
     <meta name="description" content="${t.meta.description}" />
     <meta name="keywords" content="${t.meta.keywords}" />
